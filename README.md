@@ -6,6 +6,6 @@ This is my first GitHub project.
 
 A place to learn Git and GitHub workflows.
 
-## Getting Staerted
+## Getting Started
 
 Clone the repo and start exploring!
